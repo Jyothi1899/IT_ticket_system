@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Ticket System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Raise IT Ticket</h2>
+
+<input type="text" id="issue" placeholder="Enter issue">
+<select id="type">
+    <option value="hardware">Hardware</option>
+    <option value="software">Software</option>
+</select>
+
+<select id="priority">
+    <option value="low">Low</option>
+    <option value="high">High</option>
+</select>
+
+<button onclick="createTicket()">Submit</button>
+
+<h2>Tickets</h2>
+<ul id="ticketList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
